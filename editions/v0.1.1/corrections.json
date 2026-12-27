@@ -1,0 +1,37 @@
+{
+  "title": "醫藏書目序",
+  "series": "10.5281/zenodo.24344378",
+  "version": "0.1.1",
+  "source_doi": "10.5281/zenodo.24344379",
+  "source_zip_sha256": "852046f4a72af494ae1fb71e08a6d82bcb2a662b6b006bd1b82c2e62b2a64e03",
+  "source_document_sha256": "ade1649000b89c6f51639affd1cf3ab85040610786dcaf367841e744fd625610",
+  "editor": "曲宸宇 / Chu, Chen-Yu",
+  "orcid": "0009-0003-9738-6914",
+  "offset_basis": "zero-based Unicode codepoints, end-exclusive. Page number is the one-based index in the archived page list.",
+  "coverage": "AI targeted review of listed loci only. No human or expert review.",
+  "entries": [
+    {
+      "id": "C001",
+      "source_image_sha256": "a43528f895d9a16472ac8b5e70f2c0b4e294d7a3351f0ea53c64acb12bc811ee",
+      "page": 2,
+      "unit": "p03R-c05",
+      "position": {
+        "old": [
+          10,
+          11
+        ],
+        "new": [
+          10,
+          11
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "問",
+      "after": "間",
+      "alternative": null,
+      "evidence": "門框內部有獨立中橫，內件為日。覆核原校記後改間。",
+      "review": "AI 定點回看，未經真人校訂"
+    }
+  ]
+}

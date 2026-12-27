@@ -1,0 +1,17 @@
+{
+  "title": "醫藏書目序",
+  "series": "10.5281/zenodo.24344378",
+  "version": "0.1.1",
+  "source_doi": "10.5281/zenodo.24344379",
+  "source_zip_sha256": "852046f4a72af494ae1fb71e08a6d82bcb2a662b6b006bd1b82c2e62b2a64e03",
+  "source_document_sha256": "ade1649000b89c6f51639affd1cf3ab85040610786dcaf367841e744fd625610",
+  "editor": "曲宸宇 / Chu, Chen-Yu",
+  "orcid": "0009-0003-9738-6914",
+  "offset_basis": "zero-based Unicode codepoints, end-exclusive. Page number is the one-based index in the archived page list.",
+  "coverage": "AI targeted review of listed loci only. No human or expert review.",
+  "applied": 1,
+  "pending": 0,
+  "units": 29,
+  "pages": 4,
+  "characters": 554
+}
